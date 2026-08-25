@@ -2,7 +2,7 @@ import tareas
 def menu():
     while True:
         try:
-            print("===GESTOR DE TAREAS===")
+            print("=== GESTOR DE TAREAS ===")
             print("1. Guardar tareas. ")
             print("2. Mostrar tareas. ")
             print("3, Buscar tareas. ")
